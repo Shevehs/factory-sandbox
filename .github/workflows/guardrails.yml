@@ -32,8 +32,8 @@ jobs:
       # deps: disabled in this sandbox. dependency-review needs the dependency graph and, on a private
       # repository, GitHub Advanced Security (see README.md). Re-enable when available or swap the tool.
       # - uses: Shevehs/soc-software-factory/.github/actions/deps@8881f3121f8d49f90a2b2ef23f3c1a34c7395ccbb6fc101426bd09beb129caca
-      # sast: pull requests from forks and Dependabot get a read-only token, so the CodeQL upload fails there.
-      # Guard with: if: github.event.pull_request.head.repo.fork == false  (and no build step: interpreted languages only)
-      - uses: Shevehs/soc-software-factory/.github/actions/sast@8881f3121f8d49f90a2b2ef23f3c1a34c7395ccbb6fc101426bd09beb129caca
-        with:
-          languages: python   # adapt to the repository
+      # sast: disabled in this sandbox. The CodeQL upload fails with "Code scanning is not enabled for this
+      # repository" (GHAS needed on a private repository, see README.md). Re-enable when available.
+      # - uses: Shevehs/soc-software-factory/.github/actions/sast@8881f3121f8d49f90a2b2ef23f3c1a34c7395ccbb6fc101426bd09beb129caca
+      #   with:
+      #     languages: python
