@@ -1,0 +1,25 @@
+{
+  "factory_version": "0.1.0-dev",
+  "files": {
+    ".github/pull_request_template.md": "fbb94b9970bfe3358029d1f8f1cb38bf4763b549789b5d798a61f276493fb9d0",
+    ".github/workflows/guardrails.yml": "c9e863b123b1075e1e4bd7babb5f2b30bb39bf6e4cfb5d0836a02312e00fe500",
+    ".gitignore": "f0f8452170be03998e103dd48aca18c75f2aeb70ce2a51561dbf847b1e6220d4",
+    "AGENTS.md": "40a8ab85cf3a1b0778ea6021dee7506312b91db534fc675c3c7adec9499d1ebe",
+    "Makefile": "71a39e0d8329e41014b7dd4218eb4ab5549cc65ebdbaf598729851cd96e4ecc8",
+    "pyproject.toml": "72ea1e8b6b7a6884e862071dcd7518b42bc0870d5e91f6d89a4c0836af63dffc",
+    "ruff.toml": "17cb55612c59e13bc863fa71e24b72e539e5e9e48621329d3f78a96101a4c74f",
+    "src/sandbox_pkg/__init__.py": "d5a75c13e8a19c9bad80aca4f08a45723a08b0d68fff3548dc23f7368e4fa119",
+    "tests/test_smoke.py": "0083675c16d7ff051e4952cfc33b8ddb2537191a3e927e106255887c0e55eee2"
+  },
+  "params": {
+    "codeowners_org": null,
+    "factory_repo": "Shevehs/soc-software-factory",
+    "no_ci": false,
+    "profile": "python",
+    "python_target": "py311",
+    "scaffold": "sandbox_pkg",
+    "sha": "8881f3121f8d49f90a2b2ef23f3c1a34c7395ccbb6fc101426bd09beb129caca",
+    "tool": "codex"
+  },
+  "source_ref": "8881f3121f8d49f90a2b2ef23f3c1a34c7395ccbb6fc101426bd09beb129caca"
+}
