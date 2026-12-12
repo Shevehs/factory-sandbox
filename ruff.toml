@@ -6,6 +6,7 @@ line-length = 100
 [lint]
 # E/W pycodestyle, F pyflakes, I imports, B bugbear, UP pyupgrade, S bandit (security),
 # SIM simplify, C4 comprehensions
+ignore = ["E501"]
 select = ["E", "F", "W", "I", "B", "UP", "S", "SIM", "C4"]
 
 [lint.per-file-ignores]
